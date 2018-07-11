@@ -6,10 +6,9 @@ The first decision which needs to be made is the choice of the compiler. This de
 # Getting started
 
 A metagrammar is composed of one or several text files, which are usually using the prefix ''.mg'' or ''.xmg''. Any text editor can be used to write XMG code, although [Emacs](https://www.gnu.org/software/emacs/) is recommended because of the different XMG modes created for it:
-
-    * the [emacs](https://sourcesup.cru.fr/xmg/xmg.el) and [vim](https://sourcesup.cru.fr/xmg/xmg.vim) modes for XMG-1 (only tree descriptions and predicate semantics).
+* the [emacs](https://sourcesup.cru.fr/xmg/xmg.el) and [vim](https://sourcesup.cru.fr/xmg/xmg.vim) modes for XMG-1 (only tree descriptions and predicate semantics).
 *  new emacs modes inspired from this one, which are automatically generated when a compiler is built (in the file .install/yap/xmg/compiler/X/generated/emacs_mode, where X is the name of the compiler).
-    * a more advanced emacs mode for tree descriptions and frame semantics: [https://github.com/xmg-hhu/xmg-mode](https://github.com/xmg-hhu/xmg-mode)
+* a more advanced emacs mode for tree descriptions and frame semantics: [https://github.com/xmg-hhu/xmg-mode](https://github.com/xmg-hhu/xmg-mode)
 
 The XMG online compiler also provides an online interactive editor: [http://xmg.phil.hhu.de/index.php/upload/workbench](http://xmg.phil.hhu.de/index.php/upload/workbench). 
 
