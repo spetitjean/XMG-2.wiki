@@ -139,10 +139,10 @@ Note that in the declare section the prefix ? (for variables) and ! (for skolem 
 
 Once the identifiers have been declared and their scope defined, we can start describing the content of the class. Basically this content is given between curly-brackets. This content can either be:
 
-    * a statement
-    * a conjunction of statements represented by ''S1 ; S2'' in the XMG formalism
-    * a disjunction of statements represented by ''S1 | S2''
-    * a statement associated to an interface (see [Interface](http://dokufarm.phil.hhu.de/xmg/doku.php?id=start#ifaceconnecting_dimensions)) 
+* a statement
+* a conjunction of statements represented by ''S1 ; S2'' in the XMG formalism
+* a disjunction of statements represented by ''S1 | S2''
+* a statement associated to an interface (see [Interface](http://dokufarm.phil.hhu.de/xmg/doku.php?id=start#ifaceconnecting_dimensions)) 
 By statement we mean:
 * an expression: E (that is a variable, a constant, an attribute-value matrix, a reference (by using a dot operator, see the example below), a disjunction of expressions, or an atomic disjunction of constant values such as ''@{n,v,s}''),
 * a unification equation: ''E1=E2'',
