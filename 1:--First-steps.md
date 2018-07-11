@@ -44,10 +44,12 @@ If the installation fails, there is probably a dependency missing. To install th
     git clone https://github.com/spetitjean/yap-6.3.git
 
 Then:
+
     ./configure --without-readline
     make 
     make install   
 For dependencies: 
+
     apt-get install libgmp3-dev
 ### Install Python3 (>3.2):
 
@@ -63,8 +65,10 @@ You can also get it as an archive here: [XMG-NG](https://drive.google.com/uc?exp
 ### Add XMG-2 to your PATH
 
 Edit your `~/.bashrc` file and add this line (your path_to_xmg should be for example `~/xmg-ng`):
+
     export PATH=path_to_xmg:$PATH    
 To edit the `bashrc` file, you can type:
+
     emacs ~/.bashrc
 
 ## Option 2: using Virtualbox
