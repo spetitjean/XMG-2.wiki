@@ -1,4 +1,8 @@
 Dimensions contain the linguistic descriptions, which are composed of constraints. Each XMG dimension comes with a specific set of constraints, which allow to describe different structures (trees, feature structures, etc). This section presents the different dimensions supported by XMG, and their description languages.
+
+The dimensions documented here are:
+[[Syn](#syn)]
+
 # SYN: a tree description language
 
 The `<syn>` dimension allows to describe trees, initially to create Tree Adjoining Grammars or Interaction Grammars. To use this language, you can either build a new compiler using the brick **syn** (contribution **treemg**) or use one of the existing compilers including the dimension: **synsem** (contribution **synsemCompiler**, with predicate based semantics) or **synframe** (contribution **synframeCompiler**, with frame based semantics).
