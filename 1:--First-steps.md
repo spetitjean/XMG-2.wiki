@@ -83,7 +83,7 @@ To get the latest version of XMG-2, regardless of the installation option you ch
     git pull
 #  Creating a first compiler
 
-The instructions detailed here is equivalent to using the script **reinstall.sh** (see section [Scripts](#scripts)). This means that you can skip this section by only typing:
+The instructions detailed here is equivalent to using the script **reinstall.sh** (see page [Scripts](#scripts)). This means that you can skip this section by only typing:
 
     ./reinstall.sh
     (at the root of the XMG-2 installation directory)
