@@ -20,7 +20,7 @@ Once you defined the nodes of the tree fragment, you can describe how they are r
 
 Each subformula you define can be added conjunctively (using ";") or disjunctively (using "|") to the description. For instance, the fragment:
 
-{{ :tree.png?nolink |}}
+![alt text](https://raw.githubusercontent.com/spetitjean/XMG-2/master/Doc/images/tree.png)
 
 
 can be represented by the following code in XMG:
@@ -109,7 +109,7 @@ The `<frame>` dimension can be used in a compiler by using the **frame** brick (
 
 This dimension allows to describe typed feature structures. These structures use conjunctive types, which means that types are not atomic, but rather sets of elementary types. When two typed feature structures get unified, the type of the resulting structure is determined by a type hierarchy. In the simple case, and if the types are compatible, the resulting type is the union of both types. 
 
- {{ :hierarchy.png?400 |}}
+![alt text](https://raw.githubusercontent.com/spetitjean/XMG-2/master/Doc/images/hierarchy.png)
 
 Type hierarchies are defined in two steps. First, the declaration of the atomic types:
 
@@ -161,7 +161,7 @@ The first three constraints are subsumption constraints. `causation -> event` me
 The three last constraints concern attributes. For instance, `causation -> cause:+ effect:+` makes sure that all frames of type causation will have attributes `cause` and `effect`, both with value `+`.
 
 
-{{ :frames.png?500 |}}
+![alt text](https://raw.githubusercontent.com/spetitjean/XMG-2/master/Doc/images/frames.png)
 
    `<frame>`{
     [causation,
