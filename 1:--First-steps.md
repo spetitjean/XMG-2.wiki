@@ -21,17 +21,22 @@ From here: http://www.gecode.org/download.html (recommended: http://www.gecode.o
     ./configure --disable-qt --disable-gist
     make 
 You should read the following if the installation is successful:        
+    
     Compilation of Gecode finished successfully. To use Gecode, either add 
     /.../gecode-3.7.3 to your search path for libraries, or install Gecode using
    make install       
     
 Then, as suggested, you can type: 
+
     make install    
+
 Note that you might need to throw this command as superuser (`sudo make install`).
 If the installation succeeds, you should be able to run Gecode, you can try it by typing:
+
     ./examples/queens
     
 If the installation fails, there is probably a dependency missing. To install them: 
+
     sudo apt-get install g++    
     sudo apt-get install make
 ###  Download and install YAP (Yet Another Prolog):
