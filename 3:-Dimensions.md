@@ -1,7 +1,7 @@
 Dimensions contain the linguistic descriptions, which are composed of constraints. Each XMG dimension comes with a specific set of constraints, which allow to describe different structures (trees, feature structures, etc). This section presents the different dimensions supported by XMG, and their description languages.
 
 The dimensions documented here are:
-[[Syn](#syn)]
+[[Syn](#syn-a-tree-description-language)]
 
 # SYN: a tree description language
 
