@@ -2,7 +2,7 @@ This section presents the different ways XMG can be used, and how to use it to g
 # Installation
 
 There are several ways to use XMG: it can be installed on the system (only for linux users), used on a virtual system, or through a webpage. The first two options are recommanded for developing large scale resources. 
-### Option 1: standard installation
+## Option 1: standard installation
 
 if you are using a Debian based distribution (like Ubuntu), open a terminal and follow the following steps:
 
