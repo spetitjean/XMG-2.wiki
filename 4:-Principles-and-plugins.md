@@ -1,5 +1,3 @@
-Principles and plugins
-
 This section contains descriptions of existing XMG principles, and a method for the user to create their own principles .
 ## Solvers and principles
 
