@@ -10,13 +10,13 @@ Here we have a node that we refer to by using the ?Y variable. This node has the
 
 Once you defined the nodes of the tree fragment, you can describe how they are related to each other. To do this, you have the following operators:
 
-* -> 	strict dominance
-* ->+ 	strict large dominance (transitive non-reflexive closure)
-* ->* 	large dominance (transitive reflexive closure)
-* >> 	strict precedence
-* >>+ 	strict large precedence (transitive non-reflexive closure)
-* >>* 	large precedence (transitive reflexive closure)
-* = 	node equation
+* `->` 	strict dominance
+* `->+` 	strict large dominance (transitive non-reflexive closure)
+* `->*` 	large dominance (transitive reflexive closure)
+* `>>` 	strict precedence
+* `>>+` 	strict large precedence (transitive non-reflexive closure)
+* `>>*` 	large precedence (transitive reflexive closure)
+* `=` 	node equation
 
 Each subformula you define can be added conjunctively (using ";") or disjunctively (using "|") to the description. For instance, the fragment:
 
