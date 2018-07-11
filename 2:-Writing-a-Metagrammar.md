@@ -36,7 +36,7 @@ Every piece of information in a XMG metagrammar is typed. This is of course the 
 
 * as an enumerated type, using the syntax `type Id = {Val1,...,ValN}` such as in: 
 
-    `type CAT={n,v,p}`    
+        type CAT={n,v,p}     
 (note that the values associated to a type are constants)
 
 * as an integer interval, using the syntax `type Id = [I1 .. I2]` such as in: 
@@ -45,15 +45,15 @@ Every piece of information in a XMG metagrammar is typed. This is of course the 
 
 * as a structured definition (T1 ... Tn represent types) `type Id = [ id1 : T1 , id2 : T2 , ..., idn : Tn ]`, such as in: 
 
-    `type ATOMIC=[
-         mode : MODE,
-         num : NUMBER,
-         gen : GENDER,
-         pers : PERS]`
+        type ATOMIC=[
+           mode : MODE,
+           num : NUMBER,
+           gen : GENDER,
+           pers : PERS]`
 
 * as an unspecified type `type Id !`, such as in: 
 
-    `type LABEL !`
+        type LABEL !
 
 (this is useful when one wants to avoid having to define acceptable values for every single piece of information). Note that XMG integrates 3 predefined types: `int`, `bool` (whose associated values are + and -) and `string`.
 
