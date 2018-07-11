@@ -1,12 +1,10 @@
-## Simple TAG example
+# Simple TAG example
 
 Now, we will see in details how to write a metagrammar. We will define a metagrammar generating a
 small TAG for French. This small TAG will contain 2 trees, namely the ones representing a transitive
 verb either with a canonical subject or a subject in relative position.
 
-
-
-### Specifying data
+## Specifying data
 
  
 First thing to do: defining the principles, types, properties and features we will use. For the sake of clarity,
@@ -23,7 +21,7 @@ We will deal with few types in this example. We only pay attention to grammatica
     property gf : GF
     feature cat : CAT
 
-### Defining blocs (tree fragments)
+## Defining blocs (tree fragments)
 
 The metagrammatical rule we will use is the following:
 
@@ -32,7 +30,7 @@ The metagrammatical rule we will use is the following:
 So we will handle 4 tree fragments: Active, CanSubject, Object, and RelSubject. The class transitive will consist of an abstraction on a conjunctive combination including a disjunction on the subject that is used.
 The Active class corresponds to the verbal spine: 
 
-{{ :active.png?100 |}}
+![alt text](https://raw.githubusercontent.com/spetitjean/XMG-2/master/Doc/images/active.png)
 
     class Active
     export ?X ?Y
@@ -44,7 +42,7 @@ The Active class corresponds to the verbal spine:
 
 The CanSubject class corresponds to the Example class introduced previously:
 
-{{ :cansubj.png?100 |}}
+![alt text](https://raw.githubusercontent.com/spetitjean/XMG-2/master/Doc/images/cansubj.png)
 
     class CanSubject
     export ?X ?Y ?Z
@@ -59,7 +57,7 @@ The CanSubject class corresponds to the Example class introduced previously:
 
 The Object class is the symetric class of CanSubject:
 
-{{ :obj.png?100 |}}
+![alt text](https://raw.githubusercontent.com/spetitjean/XMG-2/master/Doc/images/obj.png)
 
 
     class Object
@@ -75,7 +73,7 @@ The Object class is the symetric class of CanSubject:
 
 The RelSubject class and its concrete syntax are given below:
 
-{{ :relsubj.png?200 |}}
+![alt text](https://raw.githubusercontent.com/spetitjean/XMG-2/master/Doc/images/relsubj.png)
 
     class RelSubject
     export ?X ?Y ?Z
@@ -94,7 +92,7 @@ The RelSubject class and its concrete syntax are given below:
 At this point, we may wonder why associating variables to nodes ? The answer is that we still have to
 merge these fragments, we will use the exported variables to unify specific nodes.
 
-### From tree fragments to trees
+## From tree fragments to trees
 
  
 Once the basic blocs have been defined, we can combine them to produce the expected trees. We define the transitive class:
@@ -118,11 +116,11 @@ trees. So we ask for its evaluation by invoking:
 As a result we obtain the 2 following trees (the first one represents the relative subject, and the second
 one the canonical subject) :
 
-{{ :solution_1.png?300 |}}
+![alt text](https://raw.githubusercontent.com/spetitjean/XMG-2/master/Doc/images/solution_1.png)
     
-{{ :solution_2.png?200 |}}
+![alt text](https://raw.githubusercontent.com/spetitjean/XMG-2/master/Doc/images/solution_2.png)
     
-### The whole metagrammar
+## The whole metagrammar
 
 
     use unicity with (gf = subj) dims (syn)
@@ -186,6 +184,6 @@ one the canonical subject) :
     
     value transitive
     
-##  More examples
+#  More examples
 
 More examples can be found in the `Metagrammars` folder of the XMG installation directory. Some grammars are also available on the [resources](http://xmg.phil.hhu.de/index.php/upload/resources) page of the XMG website.
