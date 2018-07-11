@@ -1,8 +1,8 @@
-This section gives the general shape of a Metagrammar. The resource itself is described with domain specific languages (depending on the type of resource) which are provided by XMG dimensions. The different description languages available will be presented in the section [Dimensions](http://dokufarm.phil.hhu.de/xmg/doku.php?id=start#dimensions).
+This section gives the general shape of a Metagrammar. The resource itself is described with domain specific languages (depending on the type of resource) which are provided by XMG dimensions. The different description languages available will be presented in the section [Dimensions](https://github.com/spetitjean/XMG-2/wiki/3:-Dimensions).
 
 # Choosing a compiler
 
-The first decision which needs to be made is the choice of the compiler. This decision depends on the type of linguistic resource to describe. Each compiler was created for a specific grammar engineering task, and features a set of dimensions. This means that each compiler comes with its own language. The list of available dimensions is given in the next section ([Dimensions](http://dokufarm.phil.hhu.de/xmg/doku.php?id=start#dimensions)),  and a list of existing compilers using these dimensions is given in the section [Bricks, contributions and commands](http://dokufarm.phil.hhu.de/xmg/doku.php?id=start#bricks_contributions_and_commands). 
+The first decision which needs to be made is the choice of the compiler. This decision depends on the type of linguistic resource to describe. Each compiler was created for a specific grammar engineering task, and features a set of dimensions. This means that each compiler comes with its own language. The list of available dimensions is given in the next section ([Dimensions](https://github.com/spetitjean/XMG-2/wiki/3:-Dimensions)),  and a list of existing compilers using these dimensions is given in the section [Bricks, contributions and commands](https://github.com/spetitjean/XMG-2/wiki/6:-Bricks,-contributions-and-commands). 
 # Getting started
 
 A metagrammar is composed of one or several text files, which are usually using the prefix ''.mg'' or ''.xmg''. Any text editor can be used to write XMG code, although [Emacs](https://www.gnu.org/software/emacs/) is recommended because of the different XMG modes created for it:
@@ -26,7 +26,7 @@ To ease their development and reuse Metagrammars can be written in separated fil
 The first piece of information one has to give in a metagrammar is the principles that will be needed to compute the grammar structures. The instruction used to do this is the ''use principle with (constraints) dims (dimensions)'' statement. For instance, one may decide to force the syntactic structures of the output grammar to have the grammatical function gf with the value subj only once. This is told by:
 
     use unicity with (gf = subj) dims (syn)
-In the syn dimension, we use the unicity principle on the attribute-value ''gf = subj''. The description of the unicity principle, together with all information about principles and how to use/create them, can be found in the section [Principles and plugins](http://dokufarm.phil.hhu.de/xmg/#principles_and_plugins).
+In the syn dimension, we use the unicity principle on the attribute-value ''gf = subj''. The description of the unicity principle, together with all information about principles and how to use/create them, can be found in the section [Principles and plugins](https://github.com/spetitjean/XMG-2/wiki/3:-Dimensions).
 
 Note that principles use as parameters pieces of information that are associated to nodes with the status property (see below). 
 
@@ -63,7 +63,7 @@ Once types have been defined, we can define typed properties that will be associ
  2.   to decorate nodes with a label that is linked to the target formalism and that will appear in the output (see XMG's graphical output). The syntax used to define properties is ''property Id : Type'', such as in:
 
     property extraction : bool    
-A set of properties is specific to principles: it is the case for the properties **color** and **rank**. This means that when using these principles, these properties must be declared. See the section [Principles and plugins](http://dokufarm.phil.hhu.de/xmg/#principles_and_plugins) for more information about how to use these properties.
+A set of properties is specific to principles: it is the case for the properties **color** and **rank**. This means that when using these principles, these properties must be declared. See the section [Principles and plugins](https://github.com/spetitjean/XMG-2/wiki/4:-Principles-and-plugins) for more information about how to use these properties.
 
 Properties can also be used to give a "global" name to a node, thanks to the **name** property. To perform interfacing with the lexicon, one may want to give global names to some specific nodes, in order to be able to refer to these nodes in the lexicon. Such an interfacing can be used for instance
 to manage semantic information. To associate global names that will appear in the semi-automatically
@@ -142,12 +142,12 @@ Once the identifiers have been declared and their scope defined, we can start de
 * a statement
 * a conjunction of statements represented by ''S1 ; S2'' in the XMG formalism
 * a disjunction of statements represented by ''S1 | S2''
-* a statement associated to an interface (see [Interface](http://dokufarm.phil.hhu.de/xmg/doku.php?id=start#ifaceconnecting_dimensions)) 
+* a statement associated to an interface (see [Interface](https://github.com/spetitjean/XMG-2/wiki/3:-Dimensions#iface-connecting-dimensions)) 
 By statement we mean:
 * an expression: E (that is a variable, a constant, an attribute-value matrix, a reference (by using a dot operator, see the example below), a disjunction of expressions, or an atomic disjunction of constant values such as ''@{n,v,s}''),
 * a unification equation: ''E1=E2'',
 * a class instanciation: ''ClassId[]'' (note that the square-brackets after the class id are mandatory even if the instantiated class has no parameter),
-* a description belonging to a dimension: this is where the main description task takes place (see section [Dimensions](http://dokufarm.phil.hhu.de/xmg/doku.php?id=start#dimensions))
+* a description belonging to a dimension: this is where the main description task takes place (see section [Dimensions](https://github.com/spetitjean/XMG-2/wiki/3:-Dimensions))
 
 # Mutexes
 
