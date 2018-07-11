@@ -23,7 +23,7 @@ To ease their development and reuse Metagrammars can be written in separated fil
 
 ## Principles
 
-The first piece of information one has to give in a metagrammar is the principles that will be needed to compute the grammar structures. The instruction used to do this is the ''use principle with (constraints) dims (dimensions)'' statement. For instance, one may decide to force the syntactic structures of the output grammar to have the grammatical function gf with the value subj only once. This is told by:
+The first piece of information one has to give in a metagrammar is the principles that will be needed to compute the grammar structures. The instruction used to do this is the `use principle with (constraints) dims (dimensions)` statement. For instance, one may decide to force the syntactic structures of the output grammar to have the grammatical function `gf` with the value `subj` only once. This is told by:
 
     use unicity with (gf = subj) dims (syn)
 In the syn dimension, we use the unicity principle on the attribute-value ''gf = subj''. The description of the unicity principle, together with all information about principles and how to use/create them, can be found in the section [Principles and plugins](https://github.com/spetitjean/XMG-2/wiki/3:-Dimensions).
@@ -34,16 +34,16 @@ Note that principles use as parameters pieces of information that are associated
 
 Every piece of information in a XMG metagrammar is typed. This is of course the case for values in feature structures, but also for syntactic nodes, dimensions, classes, etc. There are 4 ways of defining types:
 
-*as an enumerated type, using the syntax ''type Id = {Val1,...,ValN}'' such as in: 
+* as an enumerated type, using the syntax `type Id = {Val1,...,ValN}` such as in: 
 
     type CAT={n,v,p}    
 (note that the values associated to a type are constants)
 
-* as an integer interval, using the syntax ''type Id = [I1 .. I2]'' such as in: 
+* as an integer interval, using the syntax `type Id = [I1 .. I2]` such as in: 
 
         type PERS=[1 .. 3]
 
-* as a structured definition (T1 ... Tn represent types) ''type Id = [ id1 : T1 , id2 : T2 , ..., idn : Tn ]'', such as in: 
+* as a structured definition (T1 ... Tn represent types) `type Id = [ id1 : T1 , id2 : T2 , ..., idn : Tn ]`, such as in: 
 
     type ATOMIC=[
          mode : MODE,
@@ -51,10 +51,10 @@ Every piece of information in a XMG metagrammar is typed. This is of course the 
          gen : GENDER,
          pers : PERS]
 
-* as an unspecified type type Id !, such as in: 
+* as an unspecified type `type Id !`, such as in: 
 
     type LABEL !
-(this is useful when one wants to avoid having to define acceptable values for every single piece of information). Note that XMG integrates 3 predefined types: int, bool (whose associated values are + and -) and string.
+(this is useful when one wants to avoid having to define acceptable values for every single piece of information). Note that XMG integrates 3 predefined types: `int`, `bool` (whose associated values are + and -) and `string`.
 
 ## Properties
 
@@ -90,13 +90,14 @@ names to nodes that will be merged. At the end, the node names are visible in th
 ##  Features
 
  
-Eventually we have to define typed features that are associated to nodes in several syntactic formalisms such as Feature-Based Tree Adjoining Grammars (FBTAG) or Interaction Grammars (IG). The definition of a feature is done by writing ''feature Id : Type'', such as in:
+Eventually we have to define typed features that are associated to nodes in several syntactic formalisms such as Feature-Based Tree Adjoining Grammars (FBTAG) or Interaction Grammars (IG). The definition of a feature is done by writing `feature Id : Type`, such as in:
+
     feature num : NUMBER
 Up to now, we have seen the declarations that are needed by the compiler to perform different tasks (syntax checking, output processing, etc). Next we will see the heart of the metagrammar: the definition of the clauses, ie the classes. 
 
 # Classes
 
-Here we will see how to define classes (i.e. the abstractions in the XMG formalism). Note that in TAG these classes refer to tree fragments. A class always begins with ''class Id'', such as in:
+Here we will see how to define classes (i.e. the abstractions in the XMG formalism). Note that in TAG these classes refer to tree fragments. A class always begins with `class Id`, such as in:
 
     class CanonicalSubj
 
@@ -104,34 +105,34 @@ N.B. A class may be parametrized, in that case the parameters are between square
 
 ## Import
 
-To reach a better factorization, a class can inherit from another one. This is done by invoking ''import Id'' (where Id is a class name), such as in:
+To reach a better factorization, a class can inherit from another one. This is done by invoking `import Id` (where Id is a class name), such as in:
 
     import TopClass[]
 That is to say, the metagrammar corresponds to an inheritance hierarchy. But what does inherit mean here ? In fact, the content of the imported class is made available to the daughter class. More precisely, a class uses identifiers to refer to specific pieces of information. When a class inherits from another one, it can reuse the identifiers of its mother class (provided they have been exported, see below). Thus, some node can be specialized by adding new features and so on.
 
-Note that XMG allows multiple inheritance, and besides it offers an extended control of the scope of the inherited identifiers, since one can restrict the import to specific identifiers, and also rename imported identifiers. Restriction is done by using the keyword ''as'':
+Note that XMG allows multiple inheritance, and besides it offers an extended control of the scope of the inherited identifiers, since one can restrict the import to specific identifiers, and also rename imported identifiers. Restriction is done by using the keyword `as`:
 
     import Class[] as [?V1,..., ?Vn]
     
-will only import the variables listed (''?V1,...,?Vn'') to the scope of the current class. Renaming is also made possible by the keyword ''as'', by using the ''='' sign:
+will only import the variables listed (`?V1,...,?Vn`) to the scope of the current class. Renaming is also made possible by the keyword `as`, by using the `=` sign:
 
     import Class[] as [?V1,...,?Vi=?X,...,?Vn] 
 
-will do the same as the previous example, except that the variable initially named ''?Vi'' will be known in this namespace as ''?X''. This is especially useful to avoid name conflicts.
+will do the same as the previous example, except that the variable initially named `?Vi` will be known in this namespace as `?X`. This is especially useful to avoid name conflicts.
 
 
 ## Export
 
-As we just saw, we use identifiers in each class. One important point when defining a class is the scope we want these identifiers to have. More precisely we can give (or not) an extern visibility to each identifier by using the export declaration. Only exported identifiers will be available when inheriting or calling (ie instantiating) a class. Identifiers are exported using ''export id1 id2 ... idn'' such as in:
+As we just saw, we use identifiers in each class. One important point when defining a class is the scope we want these identifiers to have. More precisely we can give (or not) an extern visibility to each identifier by using the export declaration. Only exported identifiers will be available when inheriting or calling (ie instantiating) a class. Identifiers are exported using `export id1 id2 ... idn` such as in:
 
     export X Y
 
 ## Identifiers
 
-In XMG, identifiers can refer either to a node, the value of a node property, or the value of a node feature. But whatever an identifier refers to, it must have been declared before by typing ''declare id1 id2 ... idn'', such as in:
+In XMG, identifiers can refer either to a node, the value of a node property, or the value of a node feature. But whatever an identifier refers to, it must have been declared before by typing `declare id1 id2 ... idn`, such as in:
 
     declare ?X ?Y ?Z
-Note that in the declare section the prefix ? (for variables) and ! (for skolem constants) are mandatory. 
+Note that in the declare section the prefix `?` (for variables) and `!` (for skolem constants) are mandatory. 
 
 
 
