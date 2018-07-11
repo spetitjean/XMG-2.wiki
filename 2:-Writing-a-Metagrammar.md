@@ -71,12 +71,12 @@ produced grammar, you have to:
 
 *  declare an enumerate type containing all the names you will use:
 
-  type NAME = {subjNode, objNode, anchor}
+    type NAME = {subjNode, objNode, anchor}
 
 
 *  declare a property ''name'' of this type:
 
-  property name  : NAME
+    property name  : NAME
 
 
 *  associate to the specific nodes the predefined names:
@@ -144,11 +144,10 @@ Once the identifiers have been declared and their scope defined, we can start de
     * a disjunction of statements represented by ''S1 | S2''
     * a statement associated to an interface (see [Interface](http://dokufarm.phil.hhu.de/xmg/doku.php?id=start#ifaceconnecting_dimensions)) 
 By statement we mean:
-
-    * an expression: E (that is a variable, a constant, an attribute-value matrix, a reference (by using a dot operator, see the example below), a disjunction of expressions, or an atomic disjunction of constant values such as ''@{n,v,s}''),
-    * a unification equation: ''E1=E2'',
-    * a class instanciation: ''ClassId[]'' (note that the square-brackets after the class id are mandatory even if the instantiated class has no parameter),
-    * a description belonging to a dimension: this is where the main description task takes place (see section [Dimensions](http://dokufarm.phil.hhu.de/xmg/doku.php?id=start#dimensions))
+* an expression: E (that is a variable, a constant, an attribute-value matrix, a reference (by using a dot operator, see the example below), a disjunction of expressions, or an atomic disjunction of constant values such as ''@{n,v,s}''),
+* a unification equation: ''E1=E2'',
+* a class instanciation: ''ClassId[]'' (note that the square-brackets after the class id are mandatory even if the instantiated class has no parameter),
+* a description belonging to a dimension: this is where the main description task takes place (see section [Dimensions](http://dokufarm.phil.hhu.de/xmg/doku.php?id=start#dimensions))
 
 # Mutexes
 
