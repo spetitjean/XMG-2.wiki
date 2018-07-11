@@ -71,17 +71,17 @@ produced grammar, you have to:
 
 *  declare an enumerate type containing all the names you will use:
 
-    type NAME = {subjNode, objNode, anchor}
+    `type NAME = {subjNode, objNode, anchor}`
 
 
 *  declare a property ''name'' of this type:
 
-    property name  : NAME
+    `property name  : NAME`
 
 
 *  associate to the specific nodes the predefined names:
 
-    node (mark=subst,name=objNode)[cat=n]
+    `node (mark=subst,name=objNode)[cat=n]`
 
 N.B.: make sure these name properties will not cause node unification failures, ie. do not give different
 names to nodes that will be merged. At the end, the node names are visible in the output file (as an attribute of the node element):
@@ -141,24 +141,24 @@ Note that in the declare section the prefix `?` (for variables) and `!` (for sko
 Once the identifiers have been declared and their scope defined, we can start describing the content of the class. Basically this content is given between curly-brackets. This content can either be:
 
 * a statement
-* a conjunction of statements represented by ''S1 ; S2'' in the XMG formalism
-* a disjunction of statements represented by ''S1 | S2''
+* a conjunction of statements represented by `S1 ; S2` in the XMG formalism
+* a disjunction of statements represented by `S1 | S2`
 * a statement associated to an interface (see [Interface](https://github.com/spetitjean/XMG-2/wiki/3:-Dimensions#iface-connecting-dimensions)) 
 By statement we mean:
-* an expression: E (that is a variable, a constant, an attribute-value matrix, a reference (by using a dot operator, see the example below), a disjunction of expressions, or an atomic disjunction of constant values such as ''@{n,v,s}''),
-* a unification equation: ''E1=E2'',
-* a class instanciation: ''ClassId[]'' (note that the square-brackets after the class id are mandatory even if the instantiated class has no parameter),
+* an expression: E (that is a variable, a constant, an attribute-value matrix, a reference (by using a dot operator, see the example below), a disjunction of expressions, or an atomic disjunction of constant values such as `@{n,v,s}`),
+* a unification equation: `E1=E2`,
+* a class instanciation: `ClassId[]` (note that the square-brackets after the class id are mandatory even if the instantiated class has no parameter),
 * a description belonging to a dimension: this is where the main description task takes place (see section [Dimensions](https://github.com/spetitjean/XMG-2/wiki/3:-Dimensions))
 
 # Mutexes
 
-Mutexes are the way provided by XMG to specify which classes are incompatible. To specify which classes are mutually exclusive, you first have to define a mutual exclusion set by typing ''mutex Id'' such as in:
+Mutexes are the way provided by XMG to specify which classes are incompatible. To specify which classes are mutually exclusive, you first have to define a mutual exclusion set by typing `mutex Id` such as in:
     mutex SUBJ-INV
 
-Then classes need to be added to this set by invoking ''mutex Id += ClassId'' such as in:
+Then classes need to be added to this set by invoking `mutex Id += ClassId` such as in:
     mutex SUBJ-INV += CanonicalObject
     mutex SUBJ-INV += InvertedNominalSubject
-Here we specify that we cannot use in the same description both the ''CanonicalObject'' and the ''InvertedNominalSubject'' classes.
+Here we specify that we cannot use in the same description both the `CanonicalObject` and the `InvertedNominalSubject` classes.
 
 Note that in the metagrammar file, the mutex definitions have to be placed after the type, property and feature declarations and before the valuations. This means that they can appear just before class definitions, between them, or right after.
 
@@ -167,6 +167,6 @@ Note that in the metagrammar file, the mutex definitions have to be placed after
 Once all the classes have been defined, we can ask for the evaluation of the classes that will trigger the
 combination of the fragments (ie classes calling classes that contain disjunction and/or conjunction of
 fragments). For each of these specific classes, we will obtain an accumulated tree description that may
-lead to the building of 0, 1 or more TAG trees. The syntax of the evaluation instruction in XMG is **value Id**, such as in:
+lead to the building of 0, 1 or more TAG trees. The syntax of the evaluation instruction in XMG is `value Id`, such as in:
 
     value n0Vn1 
