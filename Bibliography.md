@@ -5,7 +5,8 @@ Related papers:
 
 
 *  [[Petitjean et al., 2016](https://link.springer.com/chapter/10.1007/978-3-662-53826-5_16)] Petitjean, S., Duchier, D., and Parmentier, Y. (2016). XMG 2: Describing Description Languages. In Logical Aspects of Computational Linguistics. Celebrating 20 Years of LACL (1996–2016) 9th International Conference, LACL 2016, Nancy, France, December 5-7, 2016, Proceedings 9, pages 255–272. Springer Berlin Heidelberg.
-   * [[https://link.springer.com/chapter/10.1007/11424574_3|[Crabbé and
+   
+* [[https://link.springer.com/chapter/10.1007/11424574_3|[Crabbé and
 Duchier, 04]]] Benoît Crabbé and Denys Duchier. Metagrammar Redux, in Proceedings of CSLP’04, Roskilde, Denmark, 2004.
 
 
