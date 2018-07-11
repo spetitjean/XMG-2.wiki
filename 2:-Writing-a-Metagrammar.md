@@ -41,7 +41,7 @@ Every piece of information in a XMG metagrammar is typed. This is of course the 
 
 * as an integer interval, using the syntax `type Id = [I1 .. I2]` such as in: 
 
-        `type PERS=[1 .. 3]`
+        type PERS=[1 .. 3]
 
 * as a structured definition (T1 ... Tn represent types) `type Id = [ id1 : T1 , id2 : T2 , ..., idn : Tn ]`, such as in: 
 
