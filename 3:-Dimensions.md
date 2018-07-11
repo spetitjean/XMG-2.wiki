@@ -1,5 +1,5 @@
 Dimensions contain the linguistic descriptions, which are composed of constraints. Each XMG dimension comes with a specific set of constraints, which allow to describe different structures (trees, feature structures, etc). This section presents the different dimensions supported by XMG, and their description languages.
-## SYN: a tree description language
+# SYN: a tree description language
 
 The `<syn>` dimension allows to describe trees, initially to create Tree Adjoining Grammars or Interaction Grammars. To use this language, you can either build a new compiler using the brick **syn** (contribution **treemg**) or use one of the existing compilers including the dimension: **synsem** (contribution **synsemCompiler**, with predicate based semantics) or **synframe** (contribution **synframeCompiler**, with frame based semantics).
 
@@ -10,13 +10,13 @@ Here we have a node that we refer to by using the ?Y variable. This node has the
 
 Once you defined the nodes of the tree fragment, you can describe how they are related to each other. To do this, you have the following operators:
 
-    * -> 	strict dominance
-    * ->+ 	strict large dominance (transitive non-reflexive closure)
-    * ->* 	large dominance (transitive reflexive closure)
-    * >> 	strict precedence
-    * >>+ 	strict large precedence (transitive non-reflexive closure)
-    * >>* 	large precedence (transitive reflexive closure)
-    * = 	node equation
+* -> 	strict dominance
+* ->+ 	strict large dominance (transitive non-reflexive closure)
+* ->* 	large dominance (transitive reflexive closure)
+* >> 	strict precedence
+* >>+ 	strict large precedence (transitive non-reflexive closure)
+* >>* 	large precedence (transitive reflexive closure)
+* = 	node equation
 
 Each subformula you define can be added conjunctively (using ";") or disjunctively (using "|") to the description. For instance, the fragment:
 
@@ -34,13 +34,13 @@ can be represented by the following code in XMG:
     }
 XMG also supports an alternative way of specifiyng how the nodes are related to each other. This alternative syntax should allow the user to both define the nodes and give their relations at the same time:
 
-    * node { node } 	strict dominance
-    * node { ...+node } 	strict large dominance (transitive non-reflexive closure)
-    * node { ...node } 	large dominance (transitive reflexive closure)
-    * node node 	strict precedence
-    * node ,,,+node 	strict large precedence (transitive non-reflexive closure)
-    * node ,,,node 	large precedence (transitive reflexive closure)
-    * = 	node equation
+* node { node } 	strict dominance
+* node { ...+node } 	strict large dominance (transitive non-reflexive closure)
+* node { ...node } 	large dominance (transitive reflexive closure)
+* node node 	strict precedence
+* node ,,,+node 	strict large precedence (transitive non-reflexive closure)
+* node ,,,node 	large precedence (transitive reflexive closure)
+* = 	node equation
 
 Thus the tree fragment above could be defined in the XMG syntax the following way:
 
@@ -56,7 +56,7 @@ Thus the tree fragment above could be defined in the XMG syntax the following wa
 Note that the use of variables to refer to the nodes becomes useless inside the fragment, nonetheless we may want to assign variables to node to reuse them later through inheritence. 
 
 
-## IFACE: connecting dimensions
+# IFACE: connecting dimensions
 
 Interfaces correspond to attribute-value matrices, allowing one to associate a global name to an identifier.
 The syntax of the interface is the following (the interface is between square-brackets): 
@@ -103,7 +103,7 @@ The interface can also be accessed as a regular dimension, meaning that the `*=`
 
 
     
-## FRAME: describing semantics using typed feature structures
+# FRAME: describing semantics using typed feature structures
 
 The `<frame>` dimension can be used in a compiler by using the **frame** brick (contribution **framemg**). A set a pre-assembled compilers use this brick: **synframeCompiler** (with Tree Adjoining Grammars) and **framelpcompiler** (with morphological descriptions).
 
@@ -175,7 +175,7 @@ The three last constraints concern attributes. For instance, `causation -> cause
     ]
    }
    
-###  Exporting the type hierarchy
+##  Exporting the type hierarchy
 
 XMG computes the type hierarchy to handle the unification of typed features structures during the compilation of the metagrammar. However, to be able to reuse this type hierarchy with the generated resource (with a parser for example), the hierarchy needs to be exported. When compiling the metagrammar, the option `--more` activates the export of additional useful resources, which is the hierarchy in our case. For a file called `example.mg`, the complete command is the following:
 
@@ -183,7 +183,7 @@ XMG computes the type hierarchy to handle the unification of typed features stru
     
 The compiled grammar can then be found in the file `example.xml` and the type hierarchy in the file `more.mac`.
 
-## SEM: describing semantics using predicates
+# SEM: describing semantics using predicates
 
 Here we will see how to describe semantic information with predicates. Basically, this dimension allows one to 
 describe:
@@ -217,7 +217,7 @@ dimensions may share identifiers. Besides sharing identifiers may also be done b
 dimension. Thus XMG provides efficient devices to define a syntax / semantics interface within the 
 metagrammar.
 
-## MOPH_LP: describing morphology with ordered fields
+# MOPH_LP: describing morphology with ordered fields
 
 This dimension allows to form words by assembling morphemes. First, fields need to be defined and ordered (using constraints), then information can be added to the fields. The description language offered by dimension consists of only one keyword and two operators.
 
@@ -242,7 +242,7 @@ Metagrammars containing contributions to the **morph_lp** dimension can be compi
 
     xmg compile lp file.mg
 
-## LEMMA: describing lexicons of lemmas
+# LEMMA: describing lexicons of lemmas
 
 This dimensions is used  when parsing (with a TAG for example). The typical use of these lexicons is to list which TAG families are compatible with the lemmas of the language. The description language basically allows to associate values to different attributes. An example of class using the lemma dimension is as follows:
 
@@ -261,7 +261,7 @@ Metagrammars containing contributions to the `<lemma>` dimension (only) must be 
 
     xmg compile lex lemma.mg
     
-##  MORPHO: describing lexicons of inflected forms
+#  MORPHO: describing lexicons of inflected forms
 
 This dimensions is used when parsing (with a TAG for example). The typical use of these lexicons is to list which lemmas are compatible with the inflected forms of the language. The description language basically allows to associate values to different attributes. An example of class using the morpho dimension is as follows: 
 
