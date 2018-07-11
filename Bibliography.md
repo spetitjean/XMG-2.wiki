@@ -6,8 +6,7 @@ Related papers:
 
 *  [[Petitjean et al., 2016](https://link.springer.com/chapter/10.1007/978-3-662-53826-5_16)] Petitjean, S., Duchier, D., and Parmentier, Y. (2016). XMG 2: Describing Description Languages. In Logical Aspects of Computational Linguistics. Celebrating 20 Years of LACL (1996–2016) 9th International Conference, LACL 2016, Nancy, France, December 5-7, 2016, Proceedings 9, pages 255–272. Springer Berlin Heidelberg.
    
-* [[https://link.springer.com/chapter/10.1007/11424574_3|[Crabbé and
-Duchier, 04]]] Benoît Crabbé and Denys Duchier. Metagrammar Redux, in Proceedings of CSLP’04, Roskilde, Denmark, 2004.
+* [[Crabbé and Duchier, 04](https://link.springer.com/chapter/10.1007/11424574_3)] Benoît Crabbé and Denys Duchier. Metagrammar Redux, in Proceedings of CSLP’04, Roskilde, Denmark, 2004.
 
 
 * [[Parmentier et al., 2008](https://www.aclweb.org/anthology/W/W08/W08-2316.pdf)] Yannick Parmentier, Laura Kallmeyer, Wolfgang Maier, Timm Lichte and Johannes Dellert (2008). TuLiPA: A Syntax-Semantics Parsing Environment for Mildly Context-Sensitive Formalisms. In Proceedings of the 9th International Workshop on Tree-Adjoining Grammar and related Formalisms, June 2008. Tübingen, Germany. 121-128.
