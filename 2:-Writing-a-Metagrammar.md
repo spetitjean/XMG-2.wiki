@@ -154,9 +154,11 @@ By statement we mean:
 # Mutexes
 
 Mutexes are the way provided by XMG to specify which classes are incompatible. To specify which classes are mutually exclusive, you first have to define a mutual exclusion set by typing `mutex Id` such as in:
+
     mutex SUBJ-INV
 
 Then classes need to be added to this set by invoking `mutex Id += ClassId` such as in:
+
     mutex SUBJ-INV += CanonicalObject
     mutex SUBJ-INV += InvertedNominalSubject
 Here we specify that we cannot use in the same description both the `CanonicalObject` and the `InvertedNominalSubject` classes.
