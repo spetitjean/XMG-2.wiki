@@ -171,9 +171,9 @@ The three last constraints concern attributes. For instance, `causation -> cause
 
 Semantic descriptions with frames can as well include relations between unification variables. The different types of relations are declared in the following way:
 
-    frame-relations = { r1(a11,...,a1x), ..., rn(an1,...,any) }
+    frame-relations = { r1(a11,...,a1y), ..., rn(an1,...,anx) }
 
-where ''r1...rn'' are relation identifiers,''a11,...,a1x'' are the types of the x arguments of ''r1'', and ''an1...any'' are the types of the y arguments of ''rn''.
+where `r1...rn` are relation identifiers,`a11,...,a1y` are the types of the y arguments of `r1`, and `an1...anx` are the types of the x arguments of `rn`.
 
 
 ![alt text](https://raw.githubusercontent.com/spetitjean/XMG-2/master/Doc/images/frames.png)
