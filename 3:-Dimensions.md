@@ -169,6 +169,12 @@ The first three constraints are subsumption constraints. `causation -> event` me
 `activity motion -> locomotion` means that all frames having both type `activity` and `motion` will also have type `locomotion`.
 The three last constraints concern attributes. For instance, `causation -> cause:+ effect:+` makes sure that all frames of type causation will have attributes `cause` and `effect`, both with value `+`.
 
+Semantic descriptions with frames can as well include relations between unification variables. The different types of relations are declared in the following way:
+
+    frame-relations = { r1(a11,...,a1x), ..., rn(an1,...,any) }
+
+where ''r1...rn'' are relation identifiers,''a11,...,a1x'' are the types of the x arguments of ''r1'', and ''an1...any'' are the types of the y arguments of ''rn''.
+
 
 ![alt text](https://raw.githubusercontent.com/spetitjean/XMG-2/master/Doc/images/frames.png)
 
