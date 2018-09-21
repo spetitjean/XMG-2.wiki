@@ -180,17 +180,18 @@ where `r1...rn` are relation identifiers,`a11,...,a1y` are the types of the y ar
 
 In the frame dimension, frames are described in a very similar way to untyped feature structures. For example, the  first frame in the example above can be encoded in the following way:
 
-`   `<frame>`{`
-      `[causation,`
-       `actor:?X1,`
-       `theme:?X2,`
-       `cause: [activity,`
-                   `actor: ?X1,`
-                   `theme: ?X2],`
-      `effect:?IN[activity,`
-                   `actor: ?X2]`
-    `]`
-   `}`
+
+  `<frame>`{`
+    [causation,
+     actor:?X1,
+     theme:?X2,
+     cause: [activity,
+             actor: ?X1,
+             theme: ?X2],
+     effect:?IN[activity,
+                actor: ?X2]
+    ]
+   }
    
 ##  Exporting the type hierarchy
 
