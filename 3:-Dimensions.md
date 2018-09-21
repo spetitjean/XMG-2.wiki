@@ -178,7 +178,7 @@ where `r1...rn` are relation identifiers,`a11,...,a1y` are the types of the y ar
 
 ![alt text](https://raw.githubusercontent.com/spetitjean/XMG-2/master/Doc/images/frames.png)
 
-In the frame dimension, frames are described in a very similar way to untyped feature structures. For example, the  first frame in the example above can be encoded in the following way:
+In the frame dimension, frames are described in a very similar way to untyped feature structures. The type of the frame and the attribute-value pairs are given between square brackets, and separated by commas. Pairs are separated by a colon. For example, the  first frame in the example above can be encoded in the following way:
 
     class example
     declare ?X1 ?X2 
