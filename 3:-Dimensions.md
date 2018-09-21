@@ -183,8 +183,8 @@ In the frame dimension, frames are described in a very similar way to untyped fe
    `<frame>`{
       [causation,
        actor:?X1,
-      theme:?X2,
-      cause:    [activity,
+       theme:?X2,
+       cause: [activity,
                    actor: ?X1,
                    theme: ?X2],
       effect:?IN[activity,
