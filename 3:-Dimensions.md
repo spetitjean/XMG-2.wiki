@@ -36,7 +36,7 @@ can be represented by the following code in XMG:
 
     class Example
       declare ?X ?Y ?Z
-      {`<syn>`{
+      {<syn>{
         node ?X [cat=S] ; node ?Y [cat=N] ; node ?Z [cat=V] ;
         ?X -> ?Y ; ?X -> ?Z ; ?Y >> ?Z
       }
@@ -54,7 +54,7 @@ XMG also supports an alternative way of specifiyng how the nodes are related to 
 Thus the tree fragment above could be defined in the XMG syntax the following way:
 
     class Example
-    {`<syn>`{
+    {<syn>{
        node [cat=S] {
                node [cat=N]
                node [cat=V]
@@ -85,7 +85,7 @@ this by using the following interface:
 
     class Example
     declare ?X ?Y ?Z
-    {`<syn>`{
+    {<syn>{
        node ?X [cat=S] {
                         node ?Y [cat=N]
                         node ?Z [cat=V]
@@ -100,13 +100,13 @@ The interface can also be accessed as a regular dimension, meaning that the `*=`
 
     class Example
     declare ?X ?Y ?Z
-    {`<syn>`{
+    {<syn>{
        node ?X [cat=S] {
                         node ?Y [cat=N]
                         node ?Z [cat=V]
                        }
        };
-   `<iface>`{[subj = ?Y]}
+   <iface>{[subj = ?Y]}
     } 
     
 
@@ -183,7 +183,7 @@ In the frame dimension, frames are described in a very similar way to untyped fe
     class example
     declare ?X1 ?X2 
     {
-      `<frame>`{
+      <frame>{
         [causation,
          actor:?X1,
          theme:?X2,
@@ -224,7 +224,7 @@ In XMG concrete syntax, one may define a class with a semantic content by:
     class BinaryRel
     declare !L ?X ?Y ?P
     { 
-    `<sem>`{ !L:?P(?X,?Y) }*=[pred=?P]
+    <sem>{ !L:?P(?X,?Y) }*=[pred=?P]
     }
 
 That is to say, we define the class `BinaryRel` in which 3 variables and a skolem constant (prefixed
@@ -250,7 +250,7 @@ The following class shows concretely how the dimension can be used:
 
     class plural_suffix
     {
-    `<morph>`{
+    <morph>{
 	  field suffix;
 	  root >> suffix;
           suffix <- "s"
@@ -269,7 +269,7 @@ This dimensions is used  when parsing (with a TAG for example). The typical use 
 
     class LemmeAller
     {
-    `<lemma>` {
+    <lemma> {
       entry <- "aller";
       cat   <- v;
       fam   <- n0Vloc1
@@ -288,7 +288,7 @@ This dimensions is used when parsing (with a TAG for example). The typical use o
 
     class a
     {
-    `<morpho>` {
+    <morpho> {
       morph <- "a";
       lemma <- "avoir";
       cat   <- v
