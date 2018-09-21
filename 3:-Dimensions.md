@@ -180,7 +180,9 @@ where `r1...rn` are relation identifiers,`a11,...,a1y` are the types of the y ar
 
 In the frame dimension, frames are described in a very similar way to untyped feature structures. For example, the  first frame in the example above can be encoded in the following way:
 
-
+  class example
+  declare ?X1 ?X2 
+  {
   `<frame>`{
     [causation,
      actor:?X1,
@@ -192,6 +194,7 @@ In the frame dimension, frames are described in a very similar way to untyped fe
                 actor: ?X2]
     ]
    }
+  }
    
 ##  Exporting the type hierarchy
 
