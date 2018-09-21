@@ -178,7 +178,9 @@ where `r1...rn` are relation identifiers,`a11,...,a1y` are the types of the y ar
 
 ![alt text](https://raw.githubusercontent.com/spetitjean/XMG-2/master/Doc/images/frames.png)
 
-   `<frame>`{
+In the frame dimension, frames are described in a very similar way to untyped feature structures. For example, the  first frame in the example above can be encoded in the following way:
+
+   <frame>{
     [causation,
       actor:?X1,
       theme:?X2,
