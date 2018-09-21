@@ -195,6 +195,12 @@ In the frame dimension, frames are described in a very similar way to untyped fe
          ]
        }
     }
+
+Relations are written using parenthesis for the arguments. For example, the statement to express the relation `part-of` between the variables `?V1` and `?V2` would be:
+
+    <frame>{
+      part-of(?V1,?V2)
+    }
    
 ##  Exporting the type hierarchy
 
