@@ -12,7 +12,7 @@ if you are using a Debian based distribution (like Ubuntu), open a terminal and 
 
     sudo apt-get install git
 
-### Download and install Gecode (4.0 not supported yet):
+### Download and install Gecode (4.0 and latest not supported yet):
 
 ![alt text](https://raw.githubusercontent.com/spetitjean/XMG-2/master/Doc/images/gecode.png)
 
