@@ -60,11 +60,11 @@ For dependencies:
 ### Download XMG:
 
     git clone https://github.com/spetitjean/XMG-2.git    
-You can also get it as an archive here: [XMG-NG](https://drive.google.com/uc?export=download&id=0B2gwCa-ajJXmRmNfU1FvRFpwOGM) (this solution will not allow you to update XMG-2).
+You can also get it as an archive here: [XMG-2](https://drive.google.com/uc?export=download&id=0B2gwCa-ajJXmRmNfU1FvRFpwOGM) (this solution will not allow you to update XMG-2).
 
 ### Add XMG-2 to your PATH
 
-Edit your `~/.bashrc` file and add this line (your path_to_xmg should be for example `~/xmg-ng`):
+Edit your `~/.bashrc` file and add this line (your path_to_xmg should be for example `~/XMG-2`):
 
     export PATH=path_to_xmg:$PATH    
 To edit the `bashrc` file, you can type:
@@ -87,7 +87,7 @@ An online compiler is available at this address: [http://xmg.phil.hhu.de/index.p
 
 # Updating XMG-2
 
-To get the latest version of XMG-2, regardless of the installation option you chose, you can type this command (in the xmg-ng directory):
+To get the latest version of XMG-2, regardless of the installation option you chose, you can type this command (from the XMG-2 directory):
     
     git pull
 #  Creating a first compiler
