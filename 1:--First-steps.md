@@ -24,7 +24,7 @@ You should read the following if the installation is successful:
     
     Compilation of Gecode finished successfully. To use Gecode, either add 
     /.../gecode-3.7.3 to your search path for libraries, or install Gecode using
-   make install       
+    make install       
     
 Then, as suggested, you can type: 
 
