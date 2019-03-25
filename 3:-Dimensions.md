@@ -62,7 +62,14 @@ Thus the tree fragment above could be defined in the XMG syntax the following wa
        }
     }
 
-Note that the use of variables to refer to the nodes becomes useless inside the fragment, nonetheless we may want to assign variables to node to reuse them later through inheritence. 
+Note that the use of variables to refer to the nodes becomes useless inside the fragment, nonetheless we may want to assign variables to node to reuse them later through inheritance. 
+
+When the properties or features of a node need to be unified with a variables, one can use the keywords 'props' and 'feats'. This is useful for instance when the properties or features need to be exported.
+
+       node NN props ?P feats ?F;
+       ?F = [cat=n,top = [idx=?W,num = ?N, pers=?M] ];
+       ?P = [color=red,mark=subst] 
+
 
 
 # IFACE: connecting dimensions
