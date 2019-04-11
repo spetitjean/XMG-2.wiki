@@ -10,9 +10,13 @@ The command `fstat` compares the numbers of models for each class contained in t
 
 Grammars generated with XMG can be viewed using the default GUI packaged with XMG, as showed in the introduction. Other options are available to visualize the generated resource, each of them offering support for different types of grammars:
 
-*  Pytreeview, a tree viewer written in Python, for LTAG grammars: [https://gitlab.com/parmenti/pytreeview](https://gitlab.com/parmenti/pytreeview)
+##  The XMG webGUI
+An online tool allows to visualize LTAG grammars with semantic frames: [http://xmg.phil.hhu.de/index.php/upload/upload_viewer](http://xmg.phil.hhu.de/index.php/upload/upload_viewer).
+The viewer is optimized for Google Chrome. It was tested under Mozilla Firefox, but performance issues appear as the trees grow. The variable highlighting on click is only available on Chrome.  
+Please report any bug related to the GUI on the [GitHub tracker](https://github.com/xmg-hhu/xmg-webgui).
 
-*  the XMG webGUI, for LTAG grammars and semantic frames: [http://xmg.phil.hhu.de/index.php/upload/upload_viewer](http://xmg.phil.hhu.de/index.php/upload/upload_viewer)  
+##  Pytreeview
+Pytreeview is a tree viewer written in Python, for LTAG grammars: [https://gitlab.com/parmenti/pytreeview](https://gitlab.com/parmenti/pytreeview)
     
 # Parsers
 
