@@ -15,6 +15,9 @@ An online tool allows to visualize LTAG grammars with semantic frames: [http://x
 The viewer is optimized for Google Chrome. It was tested under Mozilla Firefox, but performance issues appear as the trees grow. The variable highlighting on click is only available on Chrome.  
 Please report any bug related to the GUI on the [GitHub tracker](https://github.com/xmg-hhu/xmg-webgui).
 
+### Exporting
+The trees and frames showed in the WebGUI can be exported as SVG files or LaTeX code. To be able to compile the exported LaTeX code, the library [avm](https://nlp.stanford.edu/manning/tex/avm-doc.pdf) is necessary. 
+
 ##  Pytreeview
 Pytreeview is a tree viewer written in Python, for LTAG grammars: [https://gitlab.com/parmenti/pytreeview](https://gitlab.com/parmenti/pytreeview)
     
