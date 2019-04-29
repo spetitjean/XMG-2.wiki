@@ -16,7 +16,7 @@ if you are using a Debian based distribution (like Ubuntu), open a terminal and 
 
 ![alt text](https://raw.githubusercontent.com/spetitjean/XMG-2/master/Doc/images/gecode.png)
 
-From here: http://www.gecode.org/download.html (recommended: http://www.gecode.org/download/gecode-3.7.3.tar.gz, also available here: [Gecode 3.7.3](https://drive.google.com/uc?export=download&id=0B2gwCa-ajJXmOUd0VHBZYnNTZ2c)).
+From here: [Gecode](http://www.gecode.org/download.html) (recommended: [Gecode 3.7.3](https://github.com/Gecode/gecode/releases/tag/release-3.7.3), also available here: [Gecode 3.7.3](https://drive.google.com/uc?export=download&id=0B2gwCa-ajJXmOUd0VHBZYnNTZ2c)).
 
     ./configure --disable-qt --disable-gist
     make 
