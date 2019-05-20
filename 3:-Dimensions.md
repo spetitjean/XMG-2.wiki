@@ -261,14 +261,14 @@ This dimension allows to form words by assembling morphemes. First, fields need 
 
 The following class shows concretely how the dimension can be used:
 
-    class plural_suffix
-    {
+  class plural_suffix
+  {
     <morph>{
-	  field suffix;
-	  root >> suffix;
-          suffix <- "s"
-    }
-    }
+      field suffix;
+      root >> suffix;
+      suffix <- "s"
+      }
+  }
     
 A field `suffix` is created, and placed on the right of another field `root` (defined in another class). The string "s" is added into the new field. This complete example can be found in the `MetaGrammars/lp_morph/example.mg file` of XMG-2 (or on [GitHub](https///github.com/spetitjean/XMG-2/blob/master/MetaGrammars/lp_morph/example.mg)).
     
