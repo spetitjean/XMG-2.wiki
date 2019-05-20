@@ -255,9 +255,9 @@ metagrammar.
 
 This dimension allows to form words by assembling morphemes. First, fields need to be defined and ordered (using constraints), then information can be added to the fields. The description language offered by dimension consists of only one keyword and two operators.
 
-    * `field` 	definition of a field
-    * `>>`   linear precedence between fields	
-    * `:` 	affectation of a value to an attribute 
+* `field` 	definition of a field
+* `>>`   linear precedence between fields	
+* `:` 	affectation of a value to an attribute 
 
 The following class shows concretely how the dimension can be used:
 
