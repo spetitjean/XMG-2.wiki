@@ -270,7 +270,7 @@ The following class shows concretely how the dimension can be used:
         }
     }
     
-A field `suffix` is created, and placed on the right of another field `root` (defined in another class). The string "s" is added into the new field. This complete example can be found in the `MetaGrammars/lp_morph/example.mg file` of XMG-2 (or on [GitHub](https///github.com/spetitjean/XMG-2/blob/master/MetaGrammars/lp_morph/example.mg)).
+A field `suffix` is created, and placed on the right of another field `root` (defined in another class). The string "s" is added into the new field. This complete example can be found in the `MetaGrammars/lp_morph/example.mg file` of XMG-2 (or on [GitHub](https://github.com/spetitjean/XMG-2/blob/master/MetaGrammars/lp_morph/example.mg)).
 
 Note that in this example, the field `suffix` is a global constant. It is also possible, and recommended, to use variables as field identifiers. In this case, the fields can be accessed (for linear ordering or affecting values) only in the class where it is defined or by using an import mechanism.    
 
