@@ -113,11 +113,11 @@ That is to say, the metagrammar corresponds to an inheritance hierarchy. But wha
 
 Note that XMG allows multiple inheritance, and besides it offers an extended control of the scope of the inherited identifiers, since one can restrict the import to specific identifiers, and also rename imported identifiers. Restriction is done by using the keyword `as`:
 
-    import Class[] as [?V1,..., ?Vn]
+    import Class[] as [?V1 ... ?Vn]
     
-will only import the variables listed (`?V1,...,?Vn`) to the scope of the current class. Renaming is also made possible by the keyword `as`, by using the `=` sign:
+will only import the variables listed (`?V1 ... ?Vn`) to the scope of the current class. Renaming is also made possible by the keyword `as`, by using the `=` sign:
 
-    import Class[] as [?V1,...,?Vi=?X,...,?Vn] 
+    import Class[] as [?V1 ... ?Vi=?X ... ?Vn] 
 
 will do the same as the previous example, except that the variable initially named `?Vi` will be known in this namespace as `?X`. This is especially useful to avoid name conflicts.
 
