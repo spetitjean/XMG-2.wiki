@@ -45,7 +45,7 @@ If the installation fails, there is probably a dependency missing. To install th
 
 Then:
 
-    ./configure --without-readline
+    ./configure --without-readline --without-minisat
     make 
     make install   
 For dependencies: 
