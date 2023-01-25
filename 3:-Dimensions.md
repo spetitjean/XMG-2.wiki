@@ -169,7 +169,8 @@ The following example makes use of all the types of constraints:
           activity motion -> locomotion,
           activity -> actor:+,
           motion -> mover:+,
-          causation -> cause:+ effect:+
+          causation -> cause:+, 
+          causation -> effect:+
     }
     
 The first three constraints are subsumption constraints. `causation -> event` means for example that all frames of type `causation` also have type `event`. The two next constraint express incompatibilities of types, meaning for instance that a frame cannot have both types `motion` and `causation`. 
