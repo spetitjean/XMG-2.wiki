@@ -131,7 +131,7 @@ Type hierarchies are defined in two steps. First, the declaration of the atomic 
 
     frame-types = {t1,t2,...,tn}
     
-where t1, t2, ..., tn are constants.
+where t1, t2, ..., tn are constants. In addition to these atomic types, the type + (most generic type, or root of the type hierarchy) is defined by default.
 
 In a second time, the atomic types get organized into a hierarchy by specifying constraints:
 
