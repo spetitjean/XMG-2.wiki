@@ -151,7 +151,7 @@ Constraints on attributes can be of the following types:
 
 *  existence constraint: `att : +`
 
-*  value constraint: `att : val`
+*  constraint on the value/type of an attribute: `att : val`
 
 *  path equality `att1 = att2`
 
