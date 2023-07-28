@@ -78,6 +78,8 @@ Use [VirtualBox](https://www.virtualbox.org/) and download one of the XMG virtua
 
 *  [Ubuntu 18.04 virtual image](https://www.dropbox.com/s/nltmtbxram2yd73/XMG-Ubuntu-18.04.ova?dl=1): includes the parser TuLiPA-frames (default password is xmg) - last updated 06/06/2018.
 
+* [Ubuntu 18.04 virtual image, updated](https://uni-duesseldorf.sciebo.de/s/2kxtivg4hJ3HO47): includes the parser TuLiPA-frames (default password is xmg) - last updated 28/07/2023. 
+
 *  [Xubuntu 18.04 virtual image](https://www.dropbox.com/s/knkg4qtfld3ir4g/XMG-Xubuntu-18.04.ova?dl=1): lighter version, includes the parser TuLiPA-frames (default password is xmg) - last updated 30/05/2018.
 
 ##  Using XMG without installing anything
